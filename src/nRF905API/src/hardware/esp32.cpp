@@ -7,6 +7,7 @@
 #include "../../board.h"	// board-> functions
 #include "../../nvram.h"	// NVRAMBuffer
 #include "../../utils.h"	// serialPrintHex()
+#include <WiFi.h>
 
 // Create an instance of the server
 #if NRF905API_HTTPS == 1
@@ -208,11 +209,11 @@ void Board::set_hostname(const char *hostname) {
 }
 
 String Board::get_localIPv6(void) {
-	return WiFi.localIPv6().toString();
+	return "unknown";
 }
 
 bool Board::enable_IPv6(void) {
-	return WiFi.enableIpV6();
+	return WiFi.enableIPv6();
 }
 
 void Board::setPinMode(const uint8_t pin, const uint8_t mode) {

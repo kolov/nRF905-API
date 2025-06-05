@@ -17,6 +17,8 @@
 #include "src/html/stylesheet.h"				// stylesheetAddHandlers()
 #include "src/html/icons.h"					// iconsAddHandlers()
 
+#include <WiFi.h>
+
 #include <DNSServer.h>
 #include <EEPROM.h>
 #if NRF905API_NTP == 1

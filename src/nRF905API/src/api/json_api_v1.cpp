@@ -6,6 +6,7 @@
 #include "../hardware/nrf905.h"				// NRF905_REGISTER_COUNT, nrf905->*
 #include "../language/language.h"				// MSG_API_*
 #include "../../nRF905API.h"					// config.*
+#include <WiFi.h>
 
 extern Board * board;						// board->*: Defined in nRF905API.ino
 extern NVRAMBuffer			config;		// config.*: Defined in nRF905API.ino

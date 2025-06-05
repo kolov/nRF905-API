@@ -6,6 +6,8 @@
 #include "../../fan.h"						// Fan class
 #include "../../utils.h"					// uint8ToString(), uint32ToString()
 
+#include <WiFi.h>
+
 extern Board * board;						// board->*: Defined in nRF905API.ino
 extern NVRAMBuffer			config;		// config.*: Defined in nRF905API.ino
 extern Fan *				fan;			// fan->*: Defined in nRF905API.ino

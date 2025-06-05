@@ -7,7 +7,7 @@
 #include "../../utils.h"					// uint8ToString(), uint32ToString(), wifiEncryptionType()
 #include "../language/language.h"				// MSG_EN_*
 #include "../hardware/nrf905.h"				// nrf905->*
-
+#include <WiFi.h>
 extern Board * board;						// board->*: Defined in nRF905API.ino
 extern NVRAMBuffer			config;		// config.*: Defined in nRF905API.ino
 extern Fan *				fan;			// fan->*: Defined in nRF905API.ino
