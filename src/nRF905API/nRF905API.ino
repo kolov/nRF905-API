@@ -62,9 +62,9 @@ void setup() {
 	Serial.print("WiFi: IP address: ");
 	Serial.println(WiFi.localIP());
 	Serial.print("WiFi: IP6 address: ");
-	if (board->enable_IPv6() == true)
-		Serial.println(board->get_localIPv6());
-	else
+	// if (board->enable_IPv6() == true)
+		// Serial.println(board->get_localIPv6());
+	// else
 		Serial.println("failed");
 	Serial.print("WiFi: Signal strength (dBm): ");
 	Serial.println(WiFi.RSSI());
@@ -532,7 +532,7 @@ void handleAPIv1Status() {
 	network["ip4_subnet"] = WiFi.subnetMask().toString();
 	network["ip4_gateway"] = WiFi.gatewayIP().toString();
 	network["ip4_dns"] = WiFi.dnsIP().toString();
-	network["ip6_addr"] = board->get_localIPv6();
+	// network["ip6_addr"] = board->get_localIPv6();
 	network["rssi"] = WiFi.RSSI();
 	network["ssid"] = WiFi.SSID();
 	network["bssid"] =  WiFi.BSSIDstr();

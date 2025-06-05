@@ -126,13 +126,13 @@ void Board::set_hostname(const char *hostname) {
 	WiFi.hostname(hostname);
 }
 
-String Board::get_localIPv6(void) {
-	return "n.a.";
-}
+// String Board::get_localIPv6(void) {
+// 	return "n.a.";
+// }
 
-bool Board::enable_IPv6(void) {
-	return false;
-}
+// bool Board::enable_IPv6(void) {
+// 	return false;
+// }
 
 void Board::setPinMode(const uint8_t pin, const uint8_t mode) {
 	pinMode(pin, mode);

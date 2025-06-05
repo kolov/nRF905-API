@@ -7,6 +7,7 @@
 #define __NRF905API_H__
 
 #include "config.h"
+#include <WiFi.h>
 
 #define FIRMWARE_TITLE			"nRF905 API"
 #define FIRMWARE_VERSION		"0.3.2"

@@ -79,8 +79,8 @@ class Board {
 		const uint32_t	get_core_revision(void);
 		String		get_hostname(void);
 		void		set_hostname(const char *hostname);
-		String		get_localIPv6(void);
-		bool		enable_IPv6(void);
+		// String		get_localIPv6(void);
+		// bool		enable_IPv6(void);
 		void		setPinMode(const uint8_t pin, const uint8_t mode);
 		void		writePin(const uint8_t pin, const uint8_t value);
 		uint8_t	readPin(const uint8_t pin);

@@ -3,8 +3,8 @@
 
 /* WiFi network settings */
 #define WIFI_HOSTNAME		"nrf905-api"
-#define WIFI_SSID		"WiFiNetwork"
-#define WIFI_PASSWORD		"SuperSecretPassword"
+#define WIFI_SSID		"pepper"
+#define WIFI_PASSWORD		"maricateche"
 
 /* Serial USB port settings */
 #define SERIAL_SPEED		115200		// Speed of the serial USB port

@@ -5,7 +5,7 @@
 #include "board.h"	// board-> functions
 #include "esp32.h"
 #include "utils.h"	// serialPrintHex()
-
+#include <WiFi.h>
 // Create an instance of the server
 #if NRF905API_HTTPS == 1
 WebServerSecure server(NRF905API_WWW_PORT);
@@ -128,13 +128,13 @@ void Board::set_hostname(const char *hostname) {
 	WiFi.setHostname(hostname);
 }
 
-String Board::get_localIPv6(void) {
-	return WiFi.localIPv6().toString();
-}
+// String Board::get_localIPv6(void) {
+// 	return WiFi.localIPv6().toString();
+// }
 
-bool Board::enable_IPv6(void) {
-	return WiFi.enableIpV6();
-}
+// bool Board::enable_IPv6(void) {
+// 	return WiFi.enableIpV6();
+// }
 
 void Board::setPinMode(const uint8_t pin, const uint8_t mode) {
 	pinMode(pin, mode);
